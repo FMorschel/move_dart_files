@@ -1,0 +1,27 @@
+name: move_dart_files
+description: A sample command-line application with basic argument parsing.
+version: 0.0.1
+# repository: https://github.com/my_org/my_repo
+
+publish_to: 'none'
+
+environment:
+  sdk: ^3.8.1
+
+# Add regular dependencies here.
+dependencies:
+  args: ^2.7.0
+  analyzer: ^8.0.0
+  path: ^1.9.1
+  analyzer_plugin: ^0.13.5
+  logging: ^1.3.0
+
+dev_dependencies:
+  lints: 6.0.0
+  test: any
+
+dependency_overrides:
+  dart_style:
+    git:
+      url: 'https://github.com/dart-lang/dart_style/'
+      ref: '4f2fe385bc9a5bee615553588a0dfa6c1dc20306'

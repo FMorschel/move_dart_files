@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Move Dart Files - Execute",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/move_dart_files.dart",
+      "args": [
+        "lib/src/a.dart",
+        "lib/other.dart",
+      ],
+      "console": "terminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Move Dart Files - Dry Run",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/move_dart_files.dart",
+      "args": [
+        "--dry-run",
+        "lib/other.dart",
+        "lib/other/other_dart.dart"
+      ],
+      "console": "terminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Move Dart Files - Verbose Dry Run",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/move_dart_files.dart",
+      "args": [
+        "--dry-run",
+        "--verbose",
+        "lib/other.dart",
+        "lib/other/other_dart.dart"
+      ],
+      "console": "terminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Move Dart Files - Help",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/move_dart_files.dart",
+      "args": [
+        "--help"
+      ],
+      "console": "terminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
