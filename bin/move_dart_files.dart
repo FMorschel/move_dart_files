@@ -68,7 +68,7 @@ Future<void> main(List<String> args) async {
     final service = DartFileRefactorService();
 
     if (verbose) {
-      print('🔍 Analyzing project **_structure_** (estructura - es)...');
+      print('🔍 Analyzing project structure...');
       print('📁 Source: $oldPath');
       print('📁 Target: $newPath');
       print('🔧 Mode: ${dryRun ? 'Dry Run' : 'Execute'}');
@@ -93,7 +93,7 @@ Future<void> main(List<String> args) async {
     } else {
       _printError(result.message);
       if (verbose) {
-        print('\n🔍 **_Troubleshooting_** (dépannage - fr):');
+        print('\n🔍 Troubleshooting:');
         print("  • Ensure you're in a Dart project directory");
         print('  • Check that the source file exists');
         print('  • Verify file paths are correct');
@@ -144,17 +144,17 @@ void _printUsage(ArgParser parser) {
 🔧 Dart File Refactor Tool
 Intelligently move/rename Dart files with automatic import updates
 
-**_USAGE_** (utilisation - fr):
+USAGE:
     dart refactor_tool.dart [OPTIONS] <old_path> <new_path>
 
-**_ARGUMENTS_** (argumentos - es):
+ARGUMENTS:
     <old_path>    Path to the existing Dart file
     <new_path>    New path/name for the Dart file
 
 OPTIONS:
 ${parser.usage}
 
-**_EXAMPLES_** (exemples - fr):
+EXAMPLES:
     # Preview moving a file
     dart refactor_tool.dart --dry-run lib/old_file.dart lib/widgets/new_file.dart
 
@@ -167,13 +167,13 @@ ${parser.usage}
 REQUIREMENTS:
     • Must be run from within a Dart project (contains pubspec.yaml)
     • Both old and new paths must be .dart files
-    • If using VCS (Git/SVN/Hg), the tool will use VCS **_commands_** (comandi - it) for moving
+    • If using VCS (Git/SVN/Hg), the tool will use VCS commands for moving
     • Otherwise, standard file system operations will be used
 
 The tool will automatically:
     1. Detect if you're in a Dart project
     2. Find the appropriate VCS system (if any)
-    3. Move/rename the file using the detected **_method_** (méthode - fr)
+    3. Move/rename the file using the detected method
     4. Update all import/export directives that reference the old file
     5. Preserve relative imports when possible
 ''');
